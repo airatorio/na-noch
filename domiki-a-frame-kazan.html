@@ -111,7 +111,7 @@ td:last-child, th:last-child { font-variant-numeric: tabular-nums; }
     <nav class="crumbs" aria-label="Навигация"><a href="./">Главная</a> / Домики A-frame</nav>
     <h1>Домики A-frame с видом на Казанку, 15 минут от Кремля</h1>
     <p class="lead">Два отдельных домика по 45 м² в лесу, в черте города. Панорамные окна, терраса над рекой, мангал и тишина. От 5 000 ₽ за ночь, до 4 гостей. На сайте без комиссии площадок.</p>
-    <img class="cover" src="img/hero.jpg" alt="Терраса домика A-frame с мангалом и видом на Казанку">
+    <img class="cover" src="img/dom-okno.jpg" alt="Треугольное окно домика A-frame с видом на Казанку">
     <div class="cta">
       <h2>Посмотрите свободные даты</h2>
       <p>Цена сразу видна, бронь занимает около минуты.</p>
@@ -120,7 +120,7 @@ td:last-child, th:last-child { font-variant-numeric: tabular-nums; }
     </div>
 
     <h2 id="doma">Что внутри</h2>
-    <img class="photo" src="img/house.jpg" alt="Светлый домик A-frame с панорамными окнами" loading="lazy">
+    <h3>Белый домик</h3><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0"><img src="img/dom-belyy-1.jpg" alt="Светлая гостиная с панорамными окнами" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"><img src="img/dom-belyy-2.jpg" alt="Диван и подвесное кресло в белом домике" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"><img src="img/dom-belyy-3.jpg" alt="Санузел в белом домике" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"><img src="img/dom-terrasa.jpg" alt="Кресло на террасе" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"></div><h3>Тёплый домик с проектором</h3><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0"><img src="img/dom-teplyy-1.jpg" alt="Домик A-frame вечером с гирляндой" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"><img src="img/dom-teplyy-2.jpg" alt="Спальня с неоновой подсветкой" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"><img src="img/dom-teplyy-3.jpg" alt="Панорамные окна с видом на реку" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"><img src="img/dom-teplyy-4.jpg" alt="Завтрак на террасе с видом" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block"></div>
     <ul>
       <li>двуспальная кровать и раскладной диван, до 4 гостей;</li>
       <li>кухня: холодильник, плита, микроволновка, чайник, посуда на 4 человек;</li>
@@ -130,6 +130,7 @@ td:last-child, th:last-child { font-variant-numeric: tabular-nums; }
       <li>в верхнем домике есть проектор и экран для кино.</li>
     </ul>
     <h2 id="ulica">Что вокруг</h2>
+    <img class="photo" src="img/dom-zakat.jpg" alt="Закат с террасы домика" loading="lazy">
     <ul>
       <li>терраса с видом на Казанку и город;</li>
       <li>мангал и зона барбекю;</li>
@@ -170,5 +171,13 @@ td:last-child, th:last-child { font-variant-numeric: tabular-nums; }
     <span><a href="tel:+79270487245">8 927 048-72-45</a> · <a href="mailto:apartkzn@mail.ru">apartkzn@mail.ru</a></span>
   </div>
 </footer>
+<script>
+/* Трафик из рекламы получает свою метку в модуле бронирования и WhatsApp */
+(function(){
+  if(new URLSearchParams(location.search).get('utm_source')!=='yandex')return;
+  document.querySelectorAll('a[href*="homereserve.ru"]').forEach(function(a){a.href='https://homereserve.ru/AABpog?tag=директ';});
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){a.href=a.href.replace('Хочу домик A-frame','Хочу домик A-frame (Директ)').replace(encodeURIComponent('Хочу домик A-frame'),encodeURIComponent('Хочу домик A-frame (Директ)'));});
+})();
+</script>
 </body>
 </html>
